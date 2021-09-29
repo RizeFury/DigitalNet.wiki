@@ -1,0 +1,20 @@
+This is the main section of the app.
+!https://i.imgur.com/dijQnOQ.png(homeview)!
+
+Here is where you can search for a variety of categories, like:
+* Evolution trees.
+* Digimon
+* Tamer
+* Memory Skill
+* Seal and 
+* Items!
+
+!https://i.imgur.com/yOa2Be4.png(categoriesview)!
+
+You can select one category and then use the button search and obtain all the results related to that category.
+!https://i.imgur.com/G1PYZsh.png!
+!https://i.imgur.com/giVFkdr.png!
+!https://i.imgur.com/el3saE2.png!
+
+Or you can leave all the categories selected and just search for something like, agu
+!https://i.imgur.com/4RWfPoH.png!
