@@ -1,0 +1,1 @@
+This are what you can see when click on result items.
