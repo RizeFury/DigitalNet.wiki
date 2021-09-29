@@ -1,0 +1,18 @@
+Here you can compare two digimon (for now, multi compare will come in the future)
+The stats that you compare are 100% lv1, you can not use another size or level.
+
+!https://i.imgur.com/oaumAuu.png!
+
+Select the two digimon to compare
+!https://i.imgur.com/S09OKzM.png!
+!https://i.imgur.com/g5MO2ye.png!
+!https://i.imgur.com/LRxBbHN.png!
+
+When you add two digimon, the compare button will be unlocked to use.
+
+!https://i.imgur.com/ggF9iZE.png!
+
+For skills:
+* Yellow = Better
+* Red = Worst
+!https://i.imgur.com/CaXFQi3.png!
